@@ -5,5 +5,5 @@
 * MySQL server with SQLAlchemy python library
 * Web interface and crowling server hosted on digital ocean (Ubuntu, oh god, why :-) )
 
-Data
-* Collected from hh.ru once a day
+# Data:
+* Data collected from hh.ru once a day
