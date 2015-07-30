@@ -1,3 +1,8 @@
+# Requirements to run
+
+* Tested on linux (CentOS7, Ubuntu 14)
+* MySQL server
+
 # Used tech
 
 * Python3
